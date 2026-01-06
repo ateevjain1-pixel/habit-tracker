@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Habit Tracker</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script> <!-- Chart.js CDN -->
+</head>
+<body>
+  <div class="app">
+    <h1>Habit Tracker</h1>
+
+    <!-- Add / select habit -->
+    <div class="habit-input">
+      <input id="habitName" type="text" placeholder="New habit (e.g. Study 1 hr)" />
+      <button id="addHabitBtn">Add Habit</button>
+
+      <select id="habitSelect"></select>
+    </div>
+
+    <!-- Daily input -->
+    <div class="today-section">
+      <span id="todayLabel"></span>
+      <button id="markDoneBtn">Mark as Done</button>
+    </div>
+
+    <!-- Progress bar -->
+    <div class="progress-container">
+      <span>Weekly Progress</span>
+      <div class="progress-bar">
+        <div id="progressFill"></div>
+      </div>
+      <span id="progressText"></span>
+    </div>
+
+    <!-- Charts -->
+    <div class="charts">
+      <canvas id="barChart"></canvas>
+      <canvas id="pieChart"></canvas>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
